@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Minecraft Server</title>
+    <style>
+        body {
+            background: #1e1e1e url('https://example.com/minecraft-bg.jpg') center/cover no-repeat;
+            color: #eee;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            padding: 3rem;
+        }
+        .container {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 2rem;
+            border-radius: 8px;
+            display: inline-block;
+            width: 100%;
+            max-width: 1200px;
+        }
+        h1 {
+            font-size: 3rem;
+            color: #c1d92f;
+            text-shadow: 2px 2px 0 #000;
+        }
+        h2 {
+            font-size: 2rem;
+            color: #ffcc00;
+        }
+        button {
+            background: #3c763d;
+            color: #fff;
+            border: none;
+            padding: .75rem 1.5rem;
+            margin: .5rem;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        button:hover {
+            background: #5cb85c;
+        }
+        .ranks, .items {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        .rank, .item {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 1rem;
+            border-radius: 8px;
+            width: 200px;
+        }
+        .rank h3, .item h3 {
+            color: #ffcc00;
+            font-size: 1.5rem;
+        }
+        .rank p, .item p {
+            color: #eee;
+        }
+        .rank img, .item img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+        .server-info {
+            background: #444;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Our Minecraft Server</h1>
+        <p>Join us and start crafting your adventure!</p>
+        <button onclick="copyIP()">Copy Server IP</button>
+        
+        <!-- Server Info Section -->
+        <div class="server-info">
+            <h2>Server Information</h2>
+            <p><strong>Server IP:</strong> mc.fakepixel.fun</p>
+            <p><strong>Version:</strong> 1.8.8 - 1.24.1</p>
+            <p><strong>Uptime:</strong> 100% (Online 24/7)</p>
+            <p><strong>Discord:</strong> <a href="https://discord.gg/xyz" style="color: #c1d92f;">Join Our Discord</a></p>
+        </div>
+
+        <!-- Ranks Section -->
+        <h2>Server Ranks</h2>
+        <div class="ranks">
+            <div class="rank">
+                <h3>VIP</h3>
+                <p>VIP rank with basic permissions.</p>
+                <p><strong>Benefits:</strong> Access to public areas, and the ability to chat and build.</p>
+                <img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/9b20222e07caf9aa6e4441b888cc6e5bc7b06a54.png" alt="VIP Rank Icon">
+            </div>
+            <div class="rank">
+                <h3>MVP</h3>
+                <p>Exclusive perks for MVP players.</p>
+                <p><strong>Benefits:</strong> Special in-game cosmetics and faster server access.</p>
+                <img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/f76783bc4f65e42aff0f64c1b05dc15b1e382c65.png" alt="MVP Rank Icon">
+            </div>
+            <div class="rank">
+                <h3>Special</h3>
+                <p>High-level rank for server administrators.</p>
+                <p><strong>Benefits:</strong> Full control over server settings, commands, and more.</p>
+                <img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/fe00824b23877cd22ec20346ddd76c19a92bdefd.png" alt="Special Rank Icon">
+            </div>
+        </div>
+
+        <!-- Items Section -->
+        <h2>Exclusive In-Game Items</h2>
+        <div class="items">
+            <div class="item">
+                <h3>ILLEGAL SWORD</h3>
+                <p><strong>Power:</strong> Sharpness 255, Unbreaking 255</p>
+                <p><strong>Price:</strong> 1000 INR</p>
+                <img src="https://i.pinimg.com/originals/ff/cd/7d/ffcd7d77a40bf328aed735235fdbe6a7.jpg" alt="ILLEGAL SWORD">
+            </div>
+            <div class="item">
+                <h3>ILLEGAL ARMOR</h3>
+                <p><strong>Protection:</strong> Protection 255, Unbreaking 255, thorns 255</p>
+                <p><strong>Price:</strong> 2000 INR </p>
+                <img src="file:///C:/Users/Glow%20Computers/Desktop/html/netherite_black_bg.png.png" alt="ILLEGAL ARMOR
+">
+            </div>
+            <div class="item">
+                <h3>ILLEGAL BOW</h3>
+                <p><strong>Special Ability:</strong> ONE HIT</p>
+                <p><strong>Price:</strong> 1000 INR</p>
+                <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2e9dae25-ce9b-4d79-8a7b-4b496501066c/d4m6cho-44a475a2-3052-45ae-a35f-13c6ee07bc44.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzJlOWRhZTI1LWNlOWItNGQ3OS04YTdiLTRiNDk2NTAxMDY2Y1wvZDRtNmNoby00NGE0NzVhMi0zMDUyLTQ1YWUtYTM1Zi0xM2M2ZWUwN2JjNDQuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.rdrXSAcWCkA3Lb5wEGYdrcD4iaaOr16dUoDyxXWRxrg" alt="lILLEGAL BOW"
+        </div>
+    </div>
+
+    <script>
+        function copyIP() {
+            const ip = 'mc.fakepixel.fun';
+            navigator.clipboard.writeText(ip).then(() => {
+                alert('Server IP copied: ' + ip);
+            });
+        }
+    </script>
+</body>
+</html>
